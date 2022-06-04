@@ -1,6 +1,6 @@
 ## Bare metal dependancies
 
-1. Install three dependancies with:
+1. Install three dependencies with:
 
         sudo apt-get update && sudo apt-get upgrade && sudo apt install apt-transport-https gnupg1 dirmngr
 
