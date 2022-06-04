@@ -1,5 +1,3 @@
-# Dependancy Primer
-
 ## Bare metal dependancies
 
 1. Install three dependancies with:
