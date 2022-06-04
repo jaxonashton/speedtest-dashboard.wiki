@@ -1,4 +1,4 @@
-## Bare metal dependancies
+## Bare metal dependencies
 
 1. Install three dependencies with:
 
